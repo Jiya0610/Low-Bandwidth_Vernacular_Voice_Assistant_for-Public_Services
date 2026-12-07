@@ -247,6 +247,8 @@ def voice_interact():
                 "recognized_text": nlp_result.original_text,
                 "assistant_text": nlp_result.response_text,
                 "intent": nlp_result.intent,
+                "intent_confidence": nlp_result.metadata.get("confidence"),
+                "entities": nlp_result.metadata.get("entities"),
                 "detected_script": nlp_result.detected_script,
                 "needs_retry": nlp_result.needs_retry,
                 "audio_url": audio_url,

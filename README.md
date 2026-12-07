@@ -105,8 +105,26 @@ Open `http://localhost:5173` in Chrome or Edge and allow microphone access when 
 From the project root:
 
 ```powershell
-python -m pytest backend/tests/test_voice_assistant.py -v
+python -m pytest backend/tests/ -v
 ```
+
+---
+
+## Objective 2: Speech Recognition & Natural Language Processing
+
+Objective 2 extends Objective 1 via modular NLP components without replacing or duplicating existing STT/TTS/audio pipelines:
+
+- **Multilingual Intent Dataset**: [backend/datasets/intent_dataset.csv](backend/datasets/intent_dataset.csv) (168 Marathi, Hindi, and English examples across 9 intents: `greeting`, `scheme_information`, `eligibility_check`, `required_documents`, `application_process`, `agricultural_information`, `help`, `goodbye`, `unknown`).
+- **Training & Evaluation**: [backend/training/train_intent_model.py](backend/training/train_intent_model.py) trains a word (1, 2) + character-wb (2, 5) TF-IDF + Logistic Regression classifier and saves `tfidf_vectorizer.pkl`, `intent_classifier.pkl`, and `intent_eval_metrics.json` in `backend/models/`.
+  ```powershell
+  python -m backend.training.train_intent_model
+  ```
+- **Modular NLP Pipeline**:
+  - [backend/modules/intent_classifier.py](backend/modules/intent_classifier.py) — predicts intent + confidence score, classifying low-confidence inputs as `unknown`.
+  - [backend/modules/entity_extractor.py](backend/modules/entity_extractor.py) — extracts candidate `scheme_names`, `crop_names`, `document_names`, `village_names`, and `agricultural_terms` (all marked `confirmed: false` for Objective 3 safety).
+  - [backend/modules/response_manager.py](backend/modules/response_manager.py) — generates concise, localized responses in Marathi, Hindi, and English.
+  - [backend/modules/nlp_processor.py](backend/modules/nlp_processor.py) — orchestrates normalization, intent classification, entity extraction, and response generation, plugging into Objective 1 via `LanguageProcessor.register_service_handler(...)`.
+  - [backend/routes/nlp_routes.py](backend/routes/nlp_routes.py) — exposes `POST /api/nlp/analyze` and `GET /api/nlp/intents`.
 
 ---
 

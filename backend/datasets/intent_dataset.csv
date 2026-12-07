@@ -1,0 +1,169 @@
+text,language,intent
+नमस्कार,mr,greeting
+नमस्कार कसे आहात,mr,greeting
+शुभ सकाळ,mr,greeting
+राम राम,mr,greeting
+जय महाराष्ट्र नमस्कार,mr,greeting
+हॅलो तुम्ही कसे आहात,mr,greeting
+नमस्ते,hi,greeting
+नमस्ते कैसे हैं आप,hi,greeting
+सुप्रभात नमस्ते,hi,greeting
+प्रणाम,hi,greeting
+हेलो कैसे हो,hi,greeting
+राम राम जी,hi,greeting
+Hello,en,greeting
+Hi there,en,greeting
+Good morning,en,greeting
+Hey how are you,en,greeting
+Namaste,en,greeting
+Good afternoon,en,greeting
+मला सरकारी योजनेची माहिती हवी आहे,mr,scheme_information
+मला शेतकरी योजनेची माहिती हवी आहे,mr,scheme_information
+पीएम किसान योजनेबद्दल सांगा,mr,scheme_information
+लाडकी बहीण योजना काय आहे,mr,scheme_information
+शासन योजनांची माहिती द्या,mr,scheme_information
+रेशन कार्ड योजनेची माहिती हवी,mr,scheme_information
+पिक विमा योजनेबद्दल माहिती मिळेल का,mr,scheme_information
+नवीन सरकारी योजना कोणत्या आहेत,mr,scheme_information
+मुझे योजना की जानकारी चाहिए,hi,scheme_information
+मुझे सरकारी योजना के बारे में बताइए,hi,scheme_information
+पीएम किसान योजना की जानकारी दीजिए,hi,scheme_information
+सरकार की नई योजनाएं कौन सी हैं,hi,scheme_information
+फसल बीमा योजना क्या है,hi,scheme_information
+राशन कार्ड योजना के बारे में जानना है,hi,scheme_information
+आयुष्मान भारत योजना की जानकारी दो,hi,scheme_information
+पेंशन योजना के बारे में बताएं,hi,scheme_information
+Tell me about government schemes,en,scheme_information
+I want information about farmer schemes,en,scheme_information
+What is PM Kisan scheme,en,scheme_information
+Give me details on public welfare schemes,en,scheme_information
+Tell me about ration card scheme,en,scheme_information
+What government schemes are available,en,scheme_information
+मी या योजनेसाठी पात्र आहे का,mr,eligibility_check
+पात्रता काय आहे,mr,eligibility_check
+मी अर्ज करू शकतो का,mr,eligibility_check
+या योजनेसाठी कोण पात्र आहे,mr,eligibility_check
+शेतकरी योजनेची पात्रता सांगा,mr,eligibility_check
+माझे उत्पन्न पात्रतेत बसते का,mr,eligibility_check
+महिला योजनेसाठी कोण पात्र ठरते,mr,eligibility_check
+क्या मैं इस योजना के लिए पात्र हूँ,hi,eligibility_check
+इस योजना की पात्रता क्या है,hi,eligibility_check
+कौन लोग आवेदन कर सकते हैं,hi,eligibility_check
+पात्रता शर्तें क्या हैं,hi,eligibility_check
+क्या किसान इस योजना के लिए योग्य हैं,hi,eligibility_check
+आयु सीमा और पात्रता बताइए,hi,eligibility_check
+क्या मुझे इस योजना का लाभ मिल सकता है,hi,eligibility_check
+Am I eligible for this scheme,en,eligibility_check
+What are the eligibility criteria,en,eligibility_check
+Who can apply for this scheme,en,eligibility_check
+Check my eligibility for farmer scheme,en,eligibility_check
+Can I qualify for pension benefits,en,eligibility_check
+What is the age and income eligibility,en,eligibility_check
+या योजनेसाठी कोणती कागदपत्रे लागतात,mr,required_documents
+कोणती कागदपत्रे आवश्यक आहेत,mr,required_documents
+अर्जासोबत काय कागदपत्रे जोडावीत,mr,required_documents
+आधार कार्ड आणि सातबारा लागेल का,mr,required_documents
+लागणारी कागदपत्रे सांगा,mr,required_documents
+रेशन कार्डसाठी कोणती कागदपत्रे हवीत,mr,required_documents
+उत्पन्नाचा दाखला आणि पासबुक लागेल का,mr,required_documents
+मुझे कौन से दस्तावेज चाहिए,hi,required_documents
+इस योजना के लिए क्या दस्तावेज लगेंगे,hi,required_documents
+कौन कौन से कागजात जरूरी हैं,hi,required_documents
+आवेदन के लिए आवश्यक दस्तावेज बताइए,hi,required_documents
+क्या आधार कार्ड और बैंक पासबुक चाहिए,hi,required_documents
+राशन कार्ड बनवाने के लिए क्या डॉक्यूमेंट लगेंगे,hi,required_documents
+आय प्रमाण पत्र चाहिए क्या,hi,required_documents
+What documents are required,en,required_documents
+Which documents do I need to submit,en,required_documents
+List of required documents for this scheme,en,required_documents
+Do I need Aadhaar card and bank passbook,en,required_documents
+What papers are needed to apply,en,required_documents
+Tell me the document checklist,en,required_documents
+अर्ज कसा करायचा,mr,application_process
+या योजनेसाठी फॉर्म कसा भरावा,mr,application_process
+अर्ज करण्याची प्रक्रिया सांगा,mr,application_process
+ऑनलाईन अर्ज कुठे करायचा,mr,application_process
+नोंदणी कशी करावी,mr,application_process
+ग्रामपंचायत किंवा सेतू केंद्रात अर्ज कसा द्यावा,mr,application_process
+योजनेचा फॉर्म कुठे मिळेल,mr,application_process
+आवेदन कैसे करें,hi,application_process
+फॉर्म कैसे भरना है,hi,application_process
+रजिस्ट्रेशन की प्रक्रिया क्या है,hi,application_process
+ऑनलाइन आवेदन कहां से करें,hi,application_process
+इस योजना में अप्लाई कैसे करना है,hi,application_process
+फॉर्म जमा करने का तरीका बताइए,hi,application_process
+पंजीकरण कैसे होगा,hi,application_process
+How do I apply for this scheme,en,application_process
+What is the application process,en,application_process
+How to fill the form,en,application_process
+Where should I submit the application,en,application_process
+Tell me the step by step registration process,en,application_process
+How can I apply online,en,application_process
+शेतीबद्दल माहिती हवी आहे,mr,agricultural_information
+सोयाबीन आणि कापूस पिकाबद्दल सांगा,mr,agricultural_information
+पिक कर्ज आणि बियाणे माहिती द्या,mr,agricultural_information
+खत आणि सिंचनाबद्दल सल्ला हवा,mr,agricultural_information
+हवामान आणि बाजारभाव माहिती सांगा,mr,agricultural_information
+गहू पिकावर रोग पडला आहे काय करावे,mr,agricultural_information
+खरीप हंगामातील पिकांबद्दल माहिती द्या,mr,agricultural_information
+खेती और फसल के बारे में जानकारी चाहिए,hi,agricultural_information
+गेहूं और धान की खेती की सलाह दीजिए,hi,agricultural_information
+बीज और खाद के बारे में बताइए,hi,agricultural_information
+फसल ऋण और सिंचाई की जानकारी दो,hi,agricultural_information
+मंडी भाव और मौसम की जानकारी चाहिए,hi,agricultural_information
+कपास और प्याज की फसल की देखभाल कैसे करें,hi,agricultural_information
+कृषि सहायता और खेती की जानकारी बताएं,hi,agricultural_information
+I need agricultural information,en,agricultural_information
+Tell me about crop loan and seeds,en,agricultural_information
+Give advice on wheat and rice farming,en,agricultural_information
+Information about fertilizer and irrigation,en,agricultural_information
+What are today market prices for crops,en,agricultural_information
+Help me with soybean cultivation,en,agricultural_information
+मला मदत हवी आहे,mr,help
+कृपया मला मदत करा,mr,help
+तुम्ही काय करू शकता,mr,help
+हे कसे वापरायचे ते सांगा,mr,help
+मला काहीच समजत नाही मदत करा,mr,help
+सहाय्य हवे आहे,mr,help
+मुझे मदद चाहिए,hi,help
+कृपया मेरी सहायता करें,hi,help
+आप क्या कर सकते हैं,hi,help
+इसका उपयोग कैसे करना है बताइए,hi,help
+मुझे समझ नहीं आ रहा मदद करें,hi,help
+मदद कीजिए,hi,help
+I need help,en,help
+Please help me,en,help
+What can you do for me,en,help
+How do I use this assistant,en,help
+Guide me please,en,help
+Can you assist me,en,help
+धन्यवाद,mr,goodbye
+खूप खूप आभारी आहे आता थांबतो,mr,goodbye
+बाय पुन्हा भेटू,mr,goodbye
+ठीक आहे निरोप घेतो,mr,goodbye
+आभार धन्यवाद,mr,goodbye
+धन्यवाद अलविदा,hi,goodbye
+बहुत बहुत शुक्रिया अब चलता हूँ,hi,goodbye
+फिर मिलेंगे बाय,hi,goodbye
+ठीक है धन्यवाद नमस्ते,hi,goodbye
+शुक्रिया आपका,hi,goodbye
+Thank you goodbye,en,goodbye
+Thanks a lot bye,en,goodbye
+See you later,en,goodbye
+Goodbye have a nice day,en,goodbye
+Thanks for your help bye,en,goodbye
+आज क्रिकेट सामना कोणी जिंकला,mr,unknown
+मला गाणे ऐकायचे आहे,mr,unknown
+आजचे तापमान किती आहे बाहेर,mr,unknown
+चहा कसा बनवायचा,mr,unknown
+चित्रपट तिकीट बुक करा,mr,unknown
+आज का क्रिकेट मैच कौन जीता,hi,unknown
+मुझे एक गाना सुनाओ,hi,unknown
+फिल्म का टिकट बुक करो,hi,unknown
+चाय बनाने की विधि बताओ,hi,unknown
+बाहर मौसम कैसा है गाना बजाओ,hi,unknown
+Who won the cricket match today,en,unknown
+Play a movie song for me,en,unknown
+Book a flight ticket,en,unknown
+What is the recipe for tea,en,unknown
+Tell me a random joke,en,unknown
