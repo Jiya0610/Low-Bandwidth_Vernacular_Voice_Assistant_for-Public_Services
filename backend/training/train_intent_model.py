@@ -90,7 +90,7 @@ def _fit_pipeline(X_train, y_train, random_state: int):
     except UnboundLocalError:
         vec = FallbackTfidfVectorizer(word_ngrams=(1, 2), char_ngrams=(2, 5))
         X_vec = vec.fit_transform(X_train)
-        clf = FallbackLogisticRegression(lr=1.2, epochs=500, reg=1e-4)
+        clf = FallbackLogisticRegression(lr=1.5, epochs=800, reg=1e-4)
         clf.fit(X_vec, y_train)
         return vec, clf, "numpy_tfidf_logreg"
 

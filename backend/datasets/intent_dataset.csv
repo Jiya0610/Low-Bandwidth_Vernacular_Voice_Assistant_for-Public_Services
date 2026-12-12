@@ -167,3 +167,72 @@ Play a movie song for me,en,unknown
 Book a flight ticket,en,unknown
 What is the recipe for tea,en,unknown
 Tell me a random joke,en,unknown
+मला नवीन अर्ज सुरू करायचा आहे,mr,start_application
+अर्ज भरायला सुरुवात करा,mr,start_application
+सरकारी योजनेचा फॉर्म भरायचा आहे,mr,start_application
+मुझे नया आवेदन शुरू करना है,hi,start_application
+योजना का फॉर्म भरना शुरू करें,hi,start_application
+I want to start a new application,en,start_application
+Start filling the scheme form,en,start_application
+पीएम किसान योजना निवडा,mr,select_scheme
+मला पीक विमा योजना निवडायची आहे,mr,select_scheme
+कुसुम योजनेसाठी अर्ज निवडायचा आहे,mr,select_scheme
+पीएम किसान योजना चुनें,hi,select_scheme
+मुझे फसल बीमा योजना चुननी है,hi,select_scheme
+Select PM Kisan scheme,en,select_scheme
+Choose PM Fasal Bima Yojana,en,select_scheme
+माझे नाव राहुल पाटील आहे,mr,provide_name
+माझं पूर्ण नाव सुमन देशमुख,mr,provide_name
+मेरा नाम राहुल पाटिल है,hi,provide_name
+मेरा पूरा नाम रमेश शर्मा है,hi,provide_name
+My name is Rahul Patil,en,provide_name
+My full name is Anita Deshmukh,en,provide_name
+माझा मोबाईल नंबर ९८७६५४३२१० आहे,mr,provide_mobile
+माझा फोन नंबर 9876543210,mr,provide_mobile
+मेरा मोबाइल नंबर 9876543210 है,hi,provide_mobile
+फोन नंबर ९८७६५४३२१०,hi,provide_mobile
+My mobile number is 9876543210,en,provide_mobile
+Phone number 9822012345,en,provide_mobile
+माझे गाव आष्टा आहे जिल्हा सांगली,mr,provide_address
+माझा पत्ता मुक्काम पोस्ट आष्टा तालुका वाळवा,mr,provide_address
+मेरा गाँव रामपुर जिला नागपुर है,hi,provide_address
+मेरा पता ग्राम शिरपुर तहसील हवेली,hi,provide_address
+My village is Ashta district Sangli,en,provide_address
+I live in Maharashtra state Sangli district,en,provide_address
+माझी शेती दोन हेक्टर आहे,mr,provide_land_details
+माझ्याकडे ३ एकर जमीन आहे,mr,provide_land_details
+मेरे पास दो हेक्टेयर खेती की जमीन है,hi,provide_land_details
+मेरी जमीन 4 एकड़ है,hi,provide_land_details
+I have 2 hectare of land,en,provide_land_details
+My cultivable land is 3 acres,en,provide_land_details
+हो हे बरोबर आहे,mr,confirm_answer
+माहिती पक्की करा बरोबर आहे,mr,confirm_answer
+हाँ यह बिल्कुल सही है,hi,confirm_answer
+सही है इसे कन्फर्म करें,hi,confirm_answer
+Yes this is correct,en,confirm_answer
+Confirm my details,en,confirm_answer
+मला माझे उत्तर बदलायचे आहे,mr,correct_answer
+चुकीचे झाले आहे सुधारा,mr,correct_answer
+मागे जा मला नाव बदलायचे आहे,mr,correct_answer
+मुझे अपना उत्तर बदलना है,hi,correct_answer
+इसे सुधारें यह गलत है,hi,correct_answer
+I want to edit my answer,en,correct_answer
+Go back and correct the previous field,en,correct_answer
+हा प्रश्न सोडून द्या,mr,skip_question
+पुढचा प्रश्न घ्या सोडा हे,mr,skip_question
+यह सवाल छोड़ दें,hi,skip_question
+आगे बढ़ें इसे स्किप करें,hi,skip_question
+Skip this question,en,skip_question
+Pass this optional field,en,skip_question
+माझा पूर्ण अर्ज दाखवा,mr,review_application
+अर्जाचा सारांश तपासायचा आहे,mr,review_application
+मेरा भरा हुआ फॉर्म दिखाइए,hi,review_application
+आवेदन की समीक्षा करें,hi,review_application
+Review my application summary,en,review_application
+Show collected form details,en,review_application
+अर्जाचा मसुदा सेव्ह करा,mr,submit_draft
+पीडीएफ तयार करा आणि सेव्ह करा,mr,submit_draft
+आवेदन का ड्राफ्ट सेव करें,hi,submit_draft
+पीडीएफ डाउनलोड के लिए सेव करें,hi,submit_draft
+Save application draft and generate PDF,en,submit_draft
+Submit draft for download,en,submit_draft

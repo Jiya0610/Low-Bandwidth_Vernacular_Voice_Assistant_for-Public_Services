@@ -128,6 +128,36 @@ Objective 2 extends Objective 1 via modular NLP components without replacing or 
 
 ---
 
+## Objective 3: Automated Government Form Filling
+
+Objective 3 adds voice-guided government scheme application drafting while preserving Objectives 1 and 2:
+
+- **Schemes & Templates**:
+  - [backend/datasets/scheme_forms/schemes.json](backend/datasets/scheme_forms/schemes.json) (PM-KISAN, PM Fasal Bima Yojana, PM-KUSUM)
+  - [backend/templates/application_templates/pm_kisan_demo.json](backend/templates/application_templates/pm_kisan_demo.json) (PM-KISAN **demonstration draft** template)
+- **PostgreSQL Database Integration**:
+  - Schema migration: [backend/migrations/001_objective3_schema.sql](backend/migrations/001_objective3_schema.sql) (`schemes`, `applications`, `application_fields`, `application_questions`)
+  - SQLAlchemy ORM & seeder: [backend/modules/database.py](backend/modules/database.py)
+  - Set `DATABASE_URL` in `.env` (never hardcode passwords):
+    ```powershell
+    $env:DATABASE_URL="postgresql+psycopg://USER:PASSWORD@localhost:5432/vernacular_voice_assistant"
+    ```
+    *(If `DATABASE_URL` is unset, it falls back to local SQLite at `backend/cache/local_applications.db` for offline testing.)*
+- **Form Filling, Validation & PDF Modules**:
+  - [backend/modules/scheme_manager.py](backend/modules/scheme_manager.py)
+  - [backend/modules/form_field_mapper.py](backend/modules/form_field_mapper.py)
+  - [backend/modules/form_validator.py](backend/modules/form_validator.py)
+  - [backend/modules/form_manager.py](backend/modules/form_manager.py)
+  - [backend/modules/application_manager.py](backend/modules/application_manager.py)
+  - [backend/modules/pdf_generator.py](backend/modules/pdf_generator.py) (ReportLab **DRAFT** PDF saved in `backend/generated_forms/`)
+- **REST API Endpoints** ([scheme_routes.py](backend/routes/scheme_routes.py), [application_routes.py](backend/routes/application_routes.py)):
+  - `GET /api/schemes`, `GET /api/schemes/<scheme_id>`
+  - `POST /api/applications/start`, `GET /api/applications`, `GET /api/applications/<id>`
+  - `POST /api/applications/<id>/answer`, `PUT /api/applications/<id>/fields/<field_name>`
+  - `POST /api/applications/<id>/review`, `POST /api/applications/<id>/save-draft`, `GET /api/applications/<id>/pdf`
+
+---
+
 ## Manual Voice Testing Checklist
 
 Test the live application across:

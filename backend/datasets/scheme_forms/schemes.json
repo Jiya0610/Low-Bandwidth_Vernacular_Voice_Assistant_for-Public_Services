@@ -1,0 +1,38 @@
+[
+  {
+    "scheme_code": "pm_kisan",
+    "scheme_name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "scheme_name_hi": "पीएम-किसान सम्मान निधि योजना",
+    "scheme_name_mr": "पीएम-किसान सन्मान निधी योजना",
+    "description_en": "Central sector scheme providing income support to eligible landholding farmer families. This module provides a DEMONSTRATION draft form only; official registration must be completed on pmkisan.gov.in.",
+    "description_hi": "पात्र भूमिधारक किसान परिवारों को आय सहायता प्रदान करने वाली केंद्रीय योजना। यह केवल एक डेमो ड्राफ्ट फॉर्म है; आधिकारिक आवेदन pmkisan.gov.in पर किया जाता है।",
+    "description_mr": "पात्र जमीनधारक शेतकरी कुटुंबांना उत्पन्न सहाय्य देणारी केंद्रीय योजना. हा केवळ प्रात्यक्षिक (Demo) मसुदा फॉर्म आहे; अधिकृत नोंदणी pmkisan.gov.in वरच करावी लागते.",
+    "official_portal": "https://pmkisan.gov.in/",
+    "has_demo_form": true,
+    "aliases": ["pm kisan", "pm-kisan", "पीएम किसान", "किसान सम्मान", "शेतकरी सन्मान"]
+  },
+  {
+    "scheme_code": "pm_fasal_bima",
+    "scheme_name": "PM Fasal Bima Yojana (PMFBY)",
+    "scheme_name_hi": "प्रधानमंत्री फसल बीमा योजना (PMFBY)",
+    "scheme_name_mr": "प्रधानमंत्री पीक विमा योजना (PMFBY)",
+    "description_en": "Crop insurance scheme protecting farmers against non-preventable natural risks. Official portal: pmfby.gov.in (Form template modularly extensible).",
+    "description_hi": "प्राकृतिक आपदाओं से फसल नुकसान की स्थिति में किसानों को बीमा सुरक्षा देने वाली योजना। आधिकारिक पोर्टल: pmfby.gov.in।",
+    "description_mr": "नैसर्गिक आपत्तींमुळे पिकांचे नुकसान झाल्यास शेतकऱ्यांना विमा संरक्षण देणारी योजना. अधिकृत पोर्टल: pmfby.gov.in.",
+    "official_portal": "https://pmfby.gov.in/",
+    "has_demo_form": false,
+    "aliases": ["fasal bima", "pik vima", "pmfby", "पीक विमा", "पिक विमा", "फसल बीमा"]
+  },
+  {
+    "scheme_code": "pm_kusum",
+    "scheme_name": "PM-KUSUM (Solar Agriculture Pump Scheme)",
+    "scheme_name_hi": "पीएम-कुसुम (सौर कृषि पंप योजना)",
+    "scheme_name_mr": "पीएम-कुसुम (सौर कृषी पंप योजना)",
+    "description_en": "Ministry of New and Renewable Energy scheme supporting solar pumps and grid-connected solar power for farmers. Official portal: pmkusum.mnre.gov.in (Form template modularly extensible).",
+    "description_hi": "किसानों के लिए सौर पंप और सौर ऊर्जा संयंत्र स्थापित करने हेतु नवीन एवं नवीकरणीय ऊर्जा मंत्रालय की योजना। आधिकारिक पोर्टल: pmkusum.mnre.gov.in।",
+    "description_mr": "शेतकऱ्यांसाठी सौर कृषी पंप व सौर ऊर्जा प्रकल्पांना सहाय्य करणारी योजना. अधिकृत पोर्टल: pmkusum.mnre.gov.in.",
+    "official_portal": "https://pmkusum.mnre.gov.in/",
+    "has_demo_form": false,
+    "aliases": ["kusum", "pm kusum", "pm-kusum", "कुसुम", "सौर पंप"]
+  }
+]

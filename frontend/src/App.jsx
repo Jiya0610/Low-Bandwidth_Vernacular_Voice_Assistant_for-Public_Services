@@ -3,6 +3,7 @@ import AudioPlayer from "./components/AudioPlayer.jsx";
 import ConversationPanel from "./components/ConversationPanel.jsx";
 import LanguageSelector from "./components/LanguageSelector.jsx";
 import MicrophoneButton from "./components/MicrophoneButton.jsx";
+import SchemeApplicationPanel from "./components/SchemeApplicationPanel.jsx";
 import { UI_STRINGS } from "./i18n/uiStrings.js";
 
 const API_BASE = import.meta.env.VITE_API_BASE_URL || "/api";
@@ -15,6 +16,7 @@ function getSupportedRecorderMimeType() {
 
 export default function App() {
   const [language, setLanguage] = useState("mr");
+  const [activeTab, setActiveTab] = useState("assistant");
   const [sessionId, setSessionId] = useState("");
   const [welcomeText, setWelcomeText] = useState("");
   const [welcomeAudioUrl, setWelcomeAudioUrl] = useState(null);
@@ -343,6 +345,34 @@ export default function App() {
       </header>
 
       <main id="main-content" tabIndex={-1} className="container my-4 flex-grow-1">
+        <ul className="nav nav-pills mb-4" role="tablist">
+          <li className="nav-item" role="presentation">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeTab === "assistant"}
+              className={`nav-link ${activeTab === "assistant" ? "active" : ""}`}
+              onClick={() => setActiveTab("assistant")}
+            >
+              Voice Assistant
+            </button>
+          </li>
+          <li className="nav-item" role="presentation">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeTab === "application"}
+              className={`nav-link ${activeTab === "application" ? "active" : ""}`}
+              onClick={() => setActiveTab("application")}
+            >
+              Government Scheme Application
+            </button>
+          </li>
+        </ul>
+
+        {activeTab === "application" ? (
+          <SchemeApplicationPanel apiBase={API_BASE} language={language} labels={labels} />
+        ) : (
         <div className="row g-4">
           {/* Left Column: Controls & Instructions */}
           <div className="col-12 col-lg-5">
@@ -446,6 +476,7 @@ export default function App() {
             </div>
           </div>
         </div>
+        )}
       </main>
 
       <footer className="bg-white border-top py-3 mt-auto">

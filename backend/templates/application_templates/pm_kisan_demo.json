@@ -1,0 +1,107 @@
+{
+  "scheme_code": "pm_kisan",
+  "title": "PM-KISAN Demonstration Application Draft",
+  "is_demo_template": true,
+  "disclaimer": "DEMONSTRATION DRAFT ONLY — Do not treat this as an officially submitted government application. Official applications must be verified and submitted through pmkisan.gov.in or an authorized CSC.",
+  "fields": [
+    {
+      "field_name": "full_name",
+      "label_en": "Farmer Full Name",
+      "label_hi": "किसान का पूरा नाम",
+      "label_mr": "शेतकऱ्याचे पूर्ण नाव",
+      "question_en": "What is your full name?",
+      "question_hi": "आपका पूरा नाम क्या है?",
+      "question_mr": "तुमचे पूर्ण नाव काय आहे?",
+      "is_required": true,
+      "field_type": "text"
+    },
+    {
+      "field_name": "guardian_name",
+      "label_en": "Father's / Guardian's Name (Optional)",
+      "label_hi": "पिता / अभिभावक का नाम (वैकल्पिक)",
+      "label_mr": "वडिलांचे / पालकांचे नाव (ऐच्छिक)",
+      "question_en": "What is your father's or guardian's name? You can say 'skip' to skip this optional question.",
+      "question_hi": "आपके पिता या अभिभावक का नाम क्या है? यह वैकल्पिक है, चाहें तो 'छोड़ें' बोल सकते हैं।",
+      "question_mr": "तुमच्या वडिलांचे किंवा पालकांचे नाव काय आहे? हा प्रश्न ऐच्छिक आहे, तुम्ही 'सोडून द्या' असेही म्हणू शकता.",
+      "is_required": false,
+      "field_type": "text"
+    },
+    {
+      "field_name": "mobile_number",
+      "label_en": "Mobile Number",
+      "label_hi": "मोबाइल नंबर",
+      "label_mr": "मोबाईल नंबर",
+      "question_en": "Please say your 10-digit Indian mobile number.",
+      "question_hi": "कृपया अपना 10 अंकों का मोबाइल नंबर बताएं।",
+      "question_mr": "कृपया तुमचा १० अंकी मोबाईल नंबर सांगा.",
+      "is_required": true,
+      "field_type": "mobile"
+    },
+    {
+      "field_name": "state",
+      "label_en": "State",
+      "label_hi": "राज्य",
+      "label_mr": "राज्य",
+      "question_en": "Which state do you live in?",
+      "question_hi": "आप किस राज्य में रहते हैं?",
+      "question_mr": "तुम्ही कोणत्या राज्यात राहता?",
+      "is_required": true,
+      "field_type": "text"
+    },
+    {
+      "field_name": "district",
+      "label_en": "District",
+      "label_hi": "जिला",
+      "label_mr": "जिल्हा",
+      "question_en": "Which district is your village in?",
+      "question_hi": "आपका जिला कौन सा है?",
+      "question_mr": "तुमचा जिल्हा कोणता आहे?",
+      "is_required": true,
+      "field_type": "text"
+    },
+    {
+      "field_name": "taluka",
+      "label_en": "Taluka / Tehsil",
+      "label_hi": "तहसील / तालुका",
+      "label_mr": "तालुका",
+      "question_en": "What is your taluka or tehsil name?",
+      "question_hi": "आपकी तहसील या तालुका का नाम क्या है?",
+      "question_mr": "तुमचा तालुका कोणता आहे?",
+      "is_required": true,
+      "field_type": "text"
+    },
+    {
+      "field_name": "village_name",
+      "label_en": "Village Name",
+      "label_hi": "गाँव का नाम",
+      "label_mr": "गावाचे नाव",
+      "question_en": "What is your village name?",
+      "question_hi": "आपके गाँव का नाम क्या है?",
+      "question_mr": "तुमचे गाव कोणते आहे?",
+      "is_required": true,
+      "field_type": "text"
+    },
+    {
+      "field_name": "address",
+      "label_en": "Address / Landmark (Optional)",
+      "label_hi": "पता (वैकल्पिक)",
+      "label_mr": "पत्ता (ऐच्छिक)",
+      "question_en": "Please provide your street or house address, or say 'skip'.",
+      "question_hi": "कृपया अपना पता बताएं, या 'छोड़ें' कहें।",
+      "question_mr": "कृपया तुमचा पत्ता सांगा, किंवा 'सोडून द्या' म्हणा.",
+      "is_required": false,
+      "field_type": "text"
+    },
+    {
+      "field_name": "landholding_area",
+      "label_en": "Cultivable Land Area (with Unit, e.g. 2 hectare / 3 acre)",
+      "label_hi": "खेती की भूमि का क्षेत्रफल (इकाई सहित, जैसे 2 हेक्टेयर)",
+      "label_mr": "शेतीचे क्षेत्रफळ (एककासह, उदा. २ हेक्टर / ३ एकर)",
+      "question_en": "How much cultivable land do you have? Please include the unit such as hectare, acre, or guntha.",
+      "question_hi": "आपके पास कितनी खेती योग्य भूमि है? कृपया हेक्टेयर या एकड़ जैसी इकाई भी बताएं।",
+      "question_mr": "तुमची शेती किती आहे? कृपया हेक्टर, एकर किंवा गुंठा असे एककही सांगा.",
+      "is_required": true,
+      "field_type": "land"
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "backend": "numpy_tfidf_logreg",
-  "dataset_size": 168,
-  "train_size": 134,
-  "test_size": 34,
+  "dataset_size": 237,
+  "train_size": 189,
+  "test_size": 48,
   "languages": [
     "en",
     "hi",
@@ -11,66 +11,143 @@
   "intents": [
     "agricultural_information",
     "application_process",
+    "confirm_answer",
+    "correct_answer",
     "eligibility_check",
     "goodbye",
     "greeting",
     "help",
+    "provide_address",
+    "provide_land_details",
+    "provide_mobile",
+    "provide_name",
     "required_documents",
+    "review_application",
     "scheme_information",
+    "select_scheme",
+    "skip_question",
+    "start_application",
+    "submit_draft",
     "unknown"
   ],
-  "holdout_accuracy": 0.7647,
-  "holdout_precision_weighted": 0.8,
-  "holdout_recall_weighted": 0.7647,
-  "holdout_f1_weighted": 0.7726,
+  "holdout_accuracy": 0.7083,
+  "holdout_precision_weighted": 0.7389,
+  "holdout_recall_weighted": 0.7083,
+  "holdout_f1_weighted": 0.6995,
   "classification_report": {
     "agricultural_information": {
-      "precision": 1.0,
-      "recall": 0.75,
-      "f1-score": 0.8571428571428571,
-      "support": 4.0
-    },
-    "application_process": {
-      "precision": 0.75,
-      "recall": 0.75,
-      "f1-score": 0.75,
-      "support": 4.0
-    },
-    "eligibility_check": {
       "precision": 0.8,
       "recall": 1.0,
       "f1-score": 0.8888888888888888,
       "support": 4.0
     },
-    "goodbye": {
+    "application_process": {
+      "precision": 0.4,
+      "recall": 0.5,
+      "f1-score": 0.4444444444444444,
+      "support": 4.0
+    },
+    "confirm_answer": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1-score": 0.6666666666666666,
+      "support": 1.0
+    },
+    "correct_answer": {
       "precision": 1.0,
       "recall": 1.0,
       "f1-score": 1.0,
+      "support": 1.0
+    },
+    "eligibility_check": {
+      "precision": 0.5,
+      "recall": 0.75,
+      "f1-score": 0.6,
+      "support": 4.0
+    },
+    "goodbye": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
       "support": 3.0
     },
     "greeting": {
-      "precision": 0.6666666666666666,
+      "precision": 1.0,
       "recall": 0.5,
-      "f1-score": 0.5714285714285714,
+      "f1-score": 0.6666666666666666,
       "support": 4.0
     },
     "help": {
-      "precision": 0.3333333333333333,
-      "recall": 0.5,
-      "f1-score": 0.4,
+      "precision": 0.5,
+      "recall": 0.75,
+      "f1-score": 0.6,
       "support": 4.0
     },
-    "required_documents": {
+    "provide_address": {
       "precision": 1.0,
       "recall": 1.0,
       "f1-score": 1.0,
+      "support": 1.0
+    },
+    "provide_land_details": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "provide_mobile": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "provide_name": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "required_documents": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1-score": 0.8571428571428571,
       "support": 4.0
     },
+    "review_application": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
     "scheme_information": {
-      "precision": 0.75,
-      "recall": 0.75,
-      "f1-score": 0.75,
-      "support": 4.0
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1-score": 0.9090909090909091,
+      "support": 5.0
+    },
+    "select_scheme": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "skip_question": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "start_application": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "submit_draft": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
     },
     "unknown": {
       "precision": 1.0,
@@ -78,18 +155,18 @@
       "f1-score": 0.8,
       "support": 3.0
     },
-    "accuracy": 0.7647058823529411,
+    "accuracy": 0.7083333333333334,
     "macro avg": {
-      "precision": 0.8111111111111111,
-      "recall": 0.7685185185185186,
-      "f1-score": 0.7797178130511464,
-      "support": 34.0
+      "precision": 0.7266666666666668,
+      "recall": 0.7041666666666666,
+      "f1-score": 0.694978354978355,
+      "support": 48.0
     },
     "weighted avg": {
-      "precision": 0.7999999999999999,
-      "recall": 0.7647058823529411,
-      "f1-score": 0.7726423902894491,
-      "support": 34.0
+      "precision": 0.7388888888888889,
+      "recall": 0.7083333333333334,
+      "f1-score": 0.6994588744588744,
+      "support": 48.0
     }
   }
 }

@@ -26,7 +26,7 @@ logger = logging.getLogger(__name__)
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 DEFAULT_MODELS_DIR = BASE_DIR / "models"
-DEFAULT_CONFIDENCE_THRESHOLD = float(os.getenv("INTENT_CONFIDENCE_THRESHOLD", "0.35"))
+DEFAULT_CONFIDENCE_THRESHOLD = float(os.getenv("INTENT_CONFIDENCE_THRESHOLD", "0.22"))
 
 SUPPORTED_INTENTS = (
     "greeting",
@@ -38,6 +38,17 @@ SUPPORTED_INTENTS = (
     "help",
     "goodbye",
     "unknown",
+    "start_application",
+    "select_scheme",
+    "provide_name",
+    "provide_mobile",
+    "provide_address",
+    "provide_land_details",
+    "confirm_answer",
+    "correct_answer",
+    "skip_question",
+    "review_application",
+    "submit_draft",
 )
 
 
